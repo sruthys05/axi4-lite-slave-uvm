@@ -20,3 +20,7 @@ vvp simv
 ## UVM testbench
 
 UVM sources are in `tb/axi4_lite_uvm_pkg.sv` and `tb/tb_axi4_lite_uvm.sv`. They provide an agent, independent AW/W-capable driver, monitor, reference-model scoreboard, functional coverage, and smoke sequence. Compile the RTL, interface, package, and top with your simulator's UVM library, then run with `+UVM_TESTNAME=axi_test`.
+
+## Architecture
+
+See [docs/architecture.md](docs/architecture.md) for the AXI4-Lite data path, register file, response handling, and UVM verification architecture.
