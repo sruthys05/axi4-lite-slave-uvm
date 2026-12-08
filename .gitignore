@@ -1,0 +1,9 @@
+simv
+*.vcd
+work/
+*.log
+*.wlf
+*.ucdb
+*.jou
+*.pb
+transcript
